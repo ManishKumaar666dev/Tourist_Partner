@@ -72,14 +72,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "SafeSphere — AI-Powered Tourist Safety" },
+      { name: "description", content: "SafeSphere keeps modern travelers protected with AI safety monitoring, geo-fencing, and instant emergency response." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "SafeSphere — AI-Powered Tourist Safety" },
+      { property: "og:description", content: "SafeSphere keeps modern travelers protected with AI safety monitoring, geo-fencing, and instant emergency response." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "SafeSphere — AI-Powered Tourist Safety" },
+      { name: "twitter:description", content: "SafeSphere keeps modern travelers protected with AI safety monitoring, geo-fencing, and instant emergency response." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/9130b382-8e4b-4fa7-aeab-fc15de509558" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/9130b382-8e4b-4fa7-aeab-fc15de509558" },
     ],
     links: [
       {

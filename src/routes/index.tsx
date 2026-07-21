@@ -10,10 +10,10 @@ export const Route = createFileRoute("/")({
         content:
           "SafeSphere keeps modern travelers protected with AI safety monitoring, geo-fencing, and instant emergency response.",
       },
-      { property: "og:title", content: "SafeSphere — AI Tourist Safety" },
+      { property: "og:title", content: "SafeSphere — AI-Powered Tourist Safety" },
       {
         property: "og:description",
-        content: "Real-time protection, AI-guided routes, instant SOS.",
+        content: "SafeSphere keeps modern travelers protected with AI safety monitoring, geo-fencing, and instant emergency response.",
       },
     ],
   }),
